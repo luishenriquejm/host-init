@@ -6,10 +6,10 @@
 SETUP="$HOME/base"
 
 curl -fsSL --create-dirs \
-  -o "$SETUP/bootstrap/macos.sh" \
+  -o "$SETUP/host-config/macos.sh" \
   https://raw.githubusercontent.com/luishenriquejm/host-init/main/macos.sh
 ```
 
 ```shell
-bash "$SETUP/bootstrap/macos.sh" mac-mini
+bash "$SETUP/host-config/macos.sh" mac-mini
 ```
